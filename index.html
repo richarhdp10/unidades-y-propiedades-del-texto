@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unidades de Medida CSS</title>
+    <link rel="stylesheet" type="text/css" href="medidas.css">
+</head>
+<body>
+    
+    <div id="contenedor-principal">
+        
+        <h1 style="font-size: 24px;">Medidas CSS</h1> 
+        
+        <p>
+            Estas son las diferentes unidades de medida utilizadas en CSS para controlar el tamaño y la disposición de los elementos en la web.
+        </p>
+
+        <div class="caja absoluta">
+            <h3>Unidades Absolutas (px, cm)</h3>
+            <p>
+                Esta caja tiene un ancho fijo de 400px y su texto usa una fuente de 14px.
+            </p>
+            <div class="pequena-cm">Altura de 1 cm</div>
+        </div>
+        
+        <div class="caja absoluta-adicional">
+            <h3>Unidades Absolutas Adicionales (in, pt, pc)</h3>
+            
+            <div class="caja-in">
+                Este div tiene un ancho de 3 in .
+            </div>
+            
+            <p class="texto-pt">
+                Esta fuente tiene un tamaño de 18pt (puntos).
+            </p>
+            
+            <p class="texto-pc">
+                Este margen inferior es de 1 pica (pc).
+            </p>
+        </div>
+        <div class="caja relativa-fuente">
+            <h3>Unidades Relativas a la Fuente (em)</h3>
+            <p class="texto-em">
+                El tamaño de esta fuente es de 1.5em.
+            </p>
+        </div>
+
+        <div class="caja relativa-padre">
+            <h3>Unidades Relativas al Padre (%)</h3>
+            <p>
+                Este párrafo tiene un margen interno que ocupa el 5% del ancho de la caja grande.
+            </p>
+        </div>
+
+        <div class="caja viewport-demo">
+            <h3>Unidades Viewport (vh, vw)</h3>
+            <p>
+                Este contenedor tiene una altura de 20vh y un ancho de 50vw.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
